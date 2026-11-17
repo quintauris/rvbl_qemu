@@ -4,7 +4,7 @@
     "$comment": "Copyright 2026 Quintauris GmbH. Licensed under the Apache License, Version 2.0 (the \"License\", https://www.apache.org/licenses/LICENSE-2.0)",
     "meta_model_version": "0.0.1",
     "word_size": 32,
-    "imports": {
+    "declarations": {
         "rvi20u32": {
             "file": "riscv/model/rvi20u32/model.json"
         },
@@ -56,13 +56,13 @@
     },
     "peripherals": {
         "0": {
-            "reference": "rvi20u32",
+            "instance_of": "rvi20u32",
             "peripheral": {
                 "base": "0"
             }
         },
         "aclint_default": {
-            "reference": "aclint",
+            "instance_of": "aclint",
             "peripheral": {
                 "base": "0x02000000"
             },
@@ -71,7 +71,7 @@
             }
         },
         "uart_default": {
-            "reference": "ns16550",
+            "instance_of": "ns16550",
             "peripheral": {
                 "base": "0x10000000",
                 "substitutions": {
