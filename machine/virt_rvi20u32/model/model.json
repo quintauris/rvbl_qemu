@@ -104,5 +104,14 @@
             "class": "uint32",
             "value": "0"
         }
+    },
+    "mappings": {
+        "reset_values": {
+            "@ns16550/addressables/registers/registers/data": {
+                "default": {
+                    "value": "0"
+                }
+            }
+        }
     }
 }
