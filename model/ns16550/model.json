@@ -1,5 +1,5 @@
 {
-    "$schema": "../../../core/meta/peripheral.schema.json",
+    "$schema": "../../../machine/meta/peripheral.schema.json",
     "name": "uart_ns16550",
     "description": {
         "content-type": "text/markdown",
