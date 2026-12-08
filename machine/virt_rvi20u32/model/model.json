@@ -6,10 +6,10 @@
     "word_size": 32,
     "declarations": {
         "rvi20u32": {
-            "file": "riscv/model/rvi20u32/model.json"
+            "import": "riscv/model/rvi20u32/model.json"
         },
         "aclint": {
-            "file": "riscv/model/aclint/model.json",
+            "import": "riscv/model/aclint/model.json",
             "substitutions": {
                 "MTIMER_TIME_OFFSET": "0xBFF8",
                 "MTIMER_COMPARE_OFFSET": "0x4000",
@@ -18,7 +18,7 @@
             }
         },
         "ns16550": {
-            "file": "qemu/model/ns16550/model.json"
+            "import": "qemu/model/ns16550/model.json"
         }
     },
     "memory_map": {
